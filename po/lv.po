@@ -4,14 +4,15 @@
 # 
 # Translators:
 # Rihards Priedītis <rprieditis@gmail.com>, 2009
+# Rihards Priedītis <rprieditis@gmail.com>, 2007,2009,2026
 # Rihards Prieditis <rprieditis@inbox.lv>, 2007
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2024-04-06 12:53+0200\n"
+"POT-Creation-Date: 2024-12-23 12:52+0100\n"
 "PO-Revision-Date: 2013-07-03 19:00+0000\n"
-"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2009\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2007,2009,2026\n"
 "Language-Team: Latvian (http://app.transifex.com/xfce/xfce-panel-plugins/language/lv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,85 +20,89 @@ msgstr ""
 "Language: lv\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
 
-#: panel-plugin/fsguard.c:261
+#: panel-plugin/fsguard.c:249
 msgid "Unable to find an appropriate application to open the mount point"
-msgstr "Nevarēja atrast piemērotu lietotni, lai atvērtu montējuma punktu"
+msgstr "Neizdevās atrast piemērotu lietotni montēšanas punkta atvēršanai"
 
-#: panel-plugin/fsguard.c:299
+#: panel-plugin/fsguard.c:287
 #, c-format
 msgid "could not check mountpoint %s, please check your config"
-msgstr "nevarēja pārbaudīt montēšanas punktu %s, lūdzu pārbaudiet uzstādījumus"
+msgstr "neizdevās pārbaudīt montēšanas punktu %s, lūdzu, pārbaudiet konfigurāciju"
 
-#: panel-plugin/fsguard.c:304 panel-plugin/fsguard.c:305
+#: panel-plugin/fsguard.c:292 panel-plugin/fsguard.c:293
 #, c-format
 msgid "%.2f GB"
 msgstr "%.2f GB"
 
-#: panel-plugin/fsguard.c:307 panel-plugin/fsguard.c:308
+#: panel-plugin/fsguard.c:295 panel-plugin/fsguard.c:296
 #, c-format
 msgid "%.0f MB"
 msgstr "%.0f MB"
 
-#: panel-plugin/fsguard.c:313
+#: panel-plugin/fsguard.c:301
 #, c-format
 msgid "%s/%s space left on %s (%s)"
-msgstr "%s/%s brīvās vietas palicis uz %s (%s)"
+msgstr "%s/%s brīvas vietas uz %s (%s)"
 
-#: panel-plugin/fsguard.c:313
+#: panel-plugin/fsguard.c:301
 #, c-format
 msgid "%s/%s space left on %s"
-msgstr "%s/%s brīvās vietas palicis uz %s"
+msgstr "%s/%s brīvas vietas uz %s"
 
-#: panel-plugin/fsguard.c:333
+#: panel-plugin/fsguard.c:321
 #, c-format
 msgid "Only %s space left on %s (%s)!"
-msgstr "Tikai %s brīvās vietas palicis uz %s (%s)!"
+msgstr "Uz %2$s (%3$s) atlicis tikai %1$s brīvas vietas!"
 
-#: panel-plugin/fsguard.c:336
+#: panel-plugin/fsguard.c:324
 #, c-format
 msgid "Only %s space left on %s!"
-msgstr "Tikai %s brīvas vietas plicis uz %s!"
+msgstr "Uz %2$s atlicis tikai %1$s brīvas vietas!"
 
-#: panel-plugin/fsguard.c:688 panel-plugin/fsguard.desktop.in:5
+#: panel-plugin/fsguard.c:660 panel-plugin/fsguard.desktop.in:5
 msgid "Free Space Checker"
-msgstr "Brīvās Vietas Pārbaudītājs"
+msgstr "Brīvās vietas pārbaudītājs"
 
-#: panel-plugin/fsguard.c:705
+#: panel-plugin/fsguard.c:663
+msgid "_Close"
+msgstr "_Aizvērt"
+
+#: panel-plugin/fsguard.c:677
 msgid "Configuration"
 msgstr "Konfigurācija"
 
-#: panel-plugin/fsguard.c:712
+#: panel-plugin/fsguard.c:684
 msgid "Mount point"
 msgstr "Montēšanas punkts"
 
-#: panel-plugin/fsguard.c:720
+#: panel-plugin/fsguard.c:692
 msgid "Warning limit (%)"
-msgstr "Brīdinājuma limits (%)"
+msgstr "Brīdinājuma robeža (%)"
 
-#: panel-plugin/fsguard.c:729
+#: panel-plugin/fsguard.c:701
 msgid "Urgent limit (%)"
-msgstr "Kritisks limits (%)"
+msgstr "Steidzamības robeža (%)"
 
-#: panel-plugin/fsguard.c:753
+#: panel-plugin/fsguard.c:725
 msgid "User Interface"
 msgstr "Lietotāja saskarne"
 
-#: panel-plugin/fsguard.c:761
+#: panel-plugin/fsguard.c:733
 msgid "Name"
 msgstr "Nosaukums"
 
-#: panel-plugin/fsguard.c:771
+#: panel-plugin/fsguard.c:743
 msgid "Display size"
-msgstr "Displeja izmērs"
+msgstr "Rādīt izmēru"
 
-#: panel-plugin/fsguard.c:775
+#: panel-plugin/fsguard.c:747
 msgid "Display meter"
-msgstr "Rādīt skaitītāju"
+msgstr "Rādīt mērītāju"
 
-#: panel-plugin/fsguard.c:779
+#: panel-plugin/fsguard.c:751
 msgid "Display button"
-msgstr "Rādīt skaitītāju"
+msgstr "Rādīt pogu"
 
 #: panel-plugin/fsguard.desktop.in:6
 msgid "Monitor free disk space"
-msgstr "Uzrauga brīvo diska vietu"
+msgstr "Uzraudzīt brīvo vietu diskā"
