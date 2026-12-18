@@ -67,7 +67,7 @@ msgstr "_Жабу"
 
 #: panel-plugin/fsguard.c:677
 msgid "Configuration"
-msgstr "Баптаулар"
+msgstr "Конфигурация"
 
 #: panel-plugin/fsguard.c:684
 msgid "Mount point"
@@ -79,7 +79,7 @@ msgstr "Ескерту шегі (%)"
 
 #: panel-plugin/fsguard.c:701
 msgid "Urgent limit (%)"
-msgstr "Қатаң шегі (%)"
+msgstr "Шұғыл ескерту шегі (%)"
 
 #: panel-plugin/fsguard.c:725
 msgid "User Interface"
@@ -95,12 +95,12 @@ msgstr "Өлшемін көрсету"
 
 #: panel-plugin/fsguard.c:747
 msgid "Display meter"
-msgstr "Индикатор"
+msgstr "Индикаторды көрсету"
 
 #: panel-plugin/fsguard.c:751
 msgid "Display button"
-msgstr "Батырмасын көрсету"
+msgstr "Батырманы көрсету"
 
 #: panel-plugin/fsguard.desktop.in:6
 msgid "Monitor free disk space"
-msgstr "Дисктегі бос орынды бақылау"
+msgstr "Дискідегі бос орынды бақылау"
