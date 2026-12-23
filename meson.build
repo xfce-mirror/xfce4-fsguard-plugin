@@ -1,7 +1,7 @@
 project(
   'xfce4-fsguard-plugin',
   'c',
-version : '1.2.0-dev',
+version : '1.2.1',
   license : 'BSD-2-Clause',
   meson_version : '>= 0.54.0',
   default_options : ['c_std=gnu11', 'buildtype=debugoptimized', 'warning_level=2']
@@ -9,7 +9,7 @@ version : '1.2.0-dev',
 
 project_namespace = 'panel-plugins'
 pkgdatadir = get_option('prefix') / get_option('datadir') / meson.project_name()
-copyright_year = '2025'
+copyright_year = '2026'
 
 cc = meson.get_compiler('c')
 pkgconfig = import('pkgconfig')

@@ -1,3 +1,24 @@
+1.2.1 (2026-12-23)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- Use xfce_panel_gtk_show_about_dialog if available
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix unreadVariable
+- gobject-linter: Fix strcmp_explicit_comparison
+- Do not compare gboolean to TRUE or FALSE
+- build: Bump min required versions
+- Fix a string leak from fsguard_read_config
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- Edit README.md
+- Remove also #include <config.h>
+- Avoid using gtk_dialog_run() for settings dialog
+- Stop using xfce_panel_plugin_(block|unblock)_menu
+- Remove autotools build
+- Translation Updates:
+  Czech, Georgian, Kazakh, Lao, Latvian, Polish, Uyghur, Vietnamese
+
 1.2.0 (2025-05-19)
 =====
 Meson has been added as a build system in this release, and the
